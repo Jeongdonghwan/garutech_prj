@@ -34,5 +34,5 @@ export const shareMeta = (path: string, alt: string, o: { title?: string; descri
 };
 
 // 서치어드바이저·서치콘솔 소유확인 — 배포할 때 받는다
-export const NAVER_VERIFY = '';
-export const GOOGLE_VERIFY = '';
+export const NAVER_VERIFY = 'c0b910f4c512bc691422b54baa8d8a222a1ffc73';
+export const GOOGLE_VERIFY = 'k8Y91ytzBcSbfT5fpjokFeWQUaz2QBYJ7-Oi2g6Tues';
